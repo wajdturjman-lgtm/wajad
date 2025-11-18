@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "439344238220",
+    "project_id": "hadhody-car",
+    "storage_bucket": "hadhody-car.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439344238220:android:3de7a5de9271e186c935a9",
+        "android_client_info": {
+          "package_name": "com.example.hadhodycar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaPobOeNAMh4Q1lNpWX7aUurNWqRUjByY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
